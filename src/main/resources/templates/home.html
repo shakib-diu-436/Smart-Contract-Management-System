@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+
+<title>Document</title>
+
+<style>
+    .container{
+        margin: auto;
+        width: 50%;
+        padding: 20px;
+        background: antiquewhite;
+    }
+</style>
+
+<div class="container">
+    <h1 data-th-text="${name}">Welcome to home page</h1>
+
+    <p>FaceBook Page : <span data-th-text="${facebookPage}"></span></p>
+
+    <p>GitHub Repo : <span th:text="${githubrepo}"></span></p>
+
+    <a th:href="${githubrepo}">Click hare to open</a>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur eligendi iste magnam nesciunt nostrum qui quidem, rem velit! Et eveniet inventore quaerat qui quisquam reiciendis sunt. A at atque blanditiis eos excepturi quis quisquam rem suscipit temporibus vitae. Ab amet deserunt dicta ea ex labore magnam, natus sequi similique voluptatibus?</p>
+</div>
+</body>
+</html>
